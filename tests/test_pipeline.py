@@ -68,3 +68,12 @@ class Benchmark(unittest.TestCase):
         self.assertEqual({(k, r["entry_id"]) for k, items in flags.items() for r in items},
                          {(r["category"], r["entry_id"]) for r in labels})
         self.assertEqual(score(rows, labels, flags)[-1]["complete"], 20)
+        wb = load_workbook(ROOT / "reports/exception-report-10000.xlsx")
+        self.assertEqual(list(wb["Summary"].values)[1:7],
+                         [tuple(m.values()) for m in score(rows, labels, flags)])
+        self.assertEqual(list(wb["Exceptions"].values)[1:],
+                         [(r["entry_id"], r["line"], r["posting_date"], r["account_code"],
+                           r["amount"], r["preparer"], r["vendor"] or None, r["reference"],
+                           k, r.get("robust_z"), r.get("counterpart_entry_id"))
+                          for k, r in sorted(((k, r) for k, items in flags.items() for r in items),
+                                             key=lambda pair: pair[1]["line"])])

@@ -46,6 +46,8 @@ Adapted from the synthetic experiment in Audit Analytics. [MIT licence](LICENSE)
 
 ## Reproduce the corrected population
 
+[Download the corrected 10,000-entry workbook](reports/exception-report-10000.xlsx). The resumed session passed four focused tests. Its ledger and answer key matched the independent replay byte for byte. The workbook here uses the same scoring format as the baseline.
+
 The resumed 128K session changed the background count to 9,972. Run the corrected version separately to preserve the original workbook. Each seed-42 population contains 20 planted events across 28 entries. This is a population correction, not an accuracy improvement due to context size.
 
 ```sh
