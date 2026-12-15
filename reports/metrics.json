@@ -1,0 +1,74 @@
+[
+  {
+    "category": "duplicate_payment",
+    "events": 4,
+    "complete": 4,
+    "flagged": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  {
+    "category": "round_amount",
+    "events": 4,
+    "complete": 4,
+    "flagged": 4,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  {
+    "category": "suspicious_reversal",
+    "events": 4,
+    "complete": 4,
+    "flagged": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  {
+    "category": "unusual_journal_entry",
+    "events": 4,
+    "complete": 4,
+    "flagged": 4,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  {
+    "category": "weekend_posting",
+    "events": 4,
+    "complete": 4,
+    "flagged": 4,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  {
+    "category": "OVERALL",
+    "events": 20,
+    "complete": 20,
+    "flagged": 28,
+    "tp": 28,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+]
